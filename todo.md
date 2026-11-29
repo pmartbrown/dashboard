@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-11-26 — Morning transcript review — +3 new items from Nov 25 SKOOL transcript**
+**Last updated: 2026-11-29 — Morning transcript review — +8 new items from Nov 12, Nov 11, Oct 27, Oct 13 SKOOL transcripts**
 
 ---
 
@@ -219,6 +219,7 @@
 | **Onboard Dylan (committed, $1M+ liquid) to Pinecone fund** — advance investor relationship | ASAP | Nov 13 PARTNER — fund onboarding | 🔴 | ⬜ |
 | **Draft and send fund committee contracts** — Pinecone Capital governance docs | This week | Nov 11 L10 — fund governance | 🟡 | ⬜ |
 | **Pursue Snyder Highway title insurance claim** — omitted $340k lien, lender in 4th position; escalate with title company | ASAP | Nov 18 TEAM — title defect discovered | 🔴 | ⬜ |
+| **Send DocuSign to formalize Dave as Acrux GP + add Dave and Adam to Pinecone investment committee** | ASAP | Oct 27 SKOOL — Acrux fund structure; Dave/Adam addition to investment committee | 🔴 | ⬜ |
 ## 🏘️ Deals — Acquisition Review
 
 | Item | Due | Context | Priority | Progress |
@@ -754,6 +755,11 @@
 | **Restructure Skool community into free/premium and VIP groups** — enable direct VIP onboarding flow | This week | Nov 20 PARTNER Raz — community structure | 🟡 | ⬜ |
 | **Set deal tracker default view to show no groups** | ASAP | Nov 18 TEAM — CRM UX fix | 🟢 | ⬜ |
 | **Use direct Claude commands for heavy tasks instead of GrokBot orchestration** — reduce token costs | Ongoing | Nov 20 PARTNER Raz — AI cost optimization | 🟢 | ⬜ |
+| **Build Connor bot code to monitor SKOOL community questions and auto-respond** | This week | Nov 11 SKOOL — AI for Operations call; Paul action item | 🟡 | ⬜ |
+| **Schedule first operations/TC training call for SKOOL community** | This week | Nov 11 SKOOL — expand training beyond acquisitions to ops/contracts/marketing | 🟡 | ⬜ |
+| **Schedule and lead AI agent training series for SKOOL VIP community** | This week | Oct 13 SKOOL — build-an-AI-team series starting from scratch; Paul committed | 🟡 | ⬜ |
+| **Set up VIP Funding Hub GitHub/Obsidian repository with community knowledge for agent access** | When possible | Oct 13 SKOOL — VIP-exclusive repo of processes/contracts for AI agent connectivity | 🟢 | ⬜ |
+| **Update RQF title vetting process to confirm how title companies send refunds (wire vs. check)** | When possible | Nov 12 SKOOL — Admin RQF action item from EMD procedures training | 🟢 | ⬜ |
 ## 🏗️ Projects — Build
 
 | Item | Due | Context | Priority | Progress |
@@ -844,6 +850,8 @@
 | **Build new community training call tracks** — operations, contracts, marketing (not just acquisitions); invite RQF ops team and high-volume TCs | This week | Plaud 2026-11-11 Community Call | 🟡 | ⬜ |
 | **Decide double-close pricing model with Justin** — debating 3-4 months; current: 1.25% flat ($250 min); proposed: 0.75% floor + broker markup; group gave feedback, needs final decision | This week | Plaud — 11-17 Panel Discussion: Real Estate Networking, Buyer Qualification, and Deal Funding | 🟡 | ⬜ |
 | **Check DSCR rental seasoning requirement** — how long rental history required before DSCR refinance available; confirm with lenders | This week | Nov 17 Plaud — DSCR & Morby Deal Advisory with Cortland Brown | 🟢 | ⬜ |
+| **Verify latest referral/lead-gen agreement, revise/shorten, circulate for signature — Jeff, Megan, Jeremy, Josh, Julian** | This week | Oct 27 SKOOL — platform white-label referral agreement update | 🟡 | ⬜ |
+| **Continue developing Acrux fund framework with Adam while proceeding with existing RQF/Pinecone opportunities** | This week | Oct 27 SKOOL — Acrux = coordinated private credit + public markets + RE vehicle | 🟡 | ⬜ |
 ---
 
 | **Build referral-lending as full RQF branch** — update processes, lender communications, partner engagement | Q4 2026 | 09-15 Lorena interview | 🔴 | |
