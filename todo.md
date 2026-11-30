@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-11-29 — Morning transcript review — +8 new items from Nov 12, Nov 11, Oct 27, Oct 13 SKOOL transcripts**
+**Last updated: 2026-11-30 — Morning transcript review — +7 new items from Nov 12, Nov 11, Nov 10, Oct 13 Plaud transcripts**
 
 ---
 
@@ -7,6 +7,7 @@
 
 | Item | Due | Context | Priority | Progress |
 |------|-----|---------|----------|----------|
+| **File $5k EMD complaints with Dept of Insurance licensing divisions** (vs. costly legal action) | This month | Plaud — 2026-11-11 L10 Financial Review | 🟢 | ⬜ |
 | **Create release for Clark loan payoff and confirm recording with local recorder** — Justin | ASAP | 11-11 L10 — Clark debt collection | 🟡 | ⬜ |
 | **Continue negotiating Michigan RV Park broker changes and confirm sellers will honor LOI terms** — Paul Brown | 2026-11-28 | Nov 18 L10 — RV Park Deal | 🔴 | ⬜ |
 | **Follow up on $300k Devin payout after anticipated completion, determine next steps** — Olivia | 2026-11-30 | Nov 18 L10 — Devin recovery | 🔴 | ⬜ |
@@ -572,6 +573,9 @@
 
 | Item | Due | Context | Priority | Progress |
 |------|-----|---------|----------|----------|
+| **North Peak: set up AI phone agent (Connor) with real phone number** for inbound surplus fund calls | When possible | Plaud — 2026-11-11 Surplus Funds w/ Brent | 🟢 | ⬜ |
+| **North Peak: make GitHub repo available for North Peak bot connection** | When possible | Plaud — 2026-10-13 Loan Recovery w/ Joseph | 🟢 | ⬜ |
+| **Update RQF lending procedures: extensions require fee payment upfront** before granting extension | This week | Plaud — 2026-10-13 Loan Recovery w/ Joseph | 🟡 | ⬜ |
 | **Switch heavy GrokBot tasks (e.g., code generation) to direct Claude commands to reduce token costs** — Raz | This week | Nov 18 L10 — AI cost optimization | 🟡 | ⬜ |
 | **Confirm member/TC limited CRM access view design (simplified layout)** | This week | Nov 18 L10 — CRM access control | 🟢 | ⬜ |
 | **Add second contact number to all wire instruction documents** | ASAP | Oct 28 L10 — Deal Flow & Capital Raising | 🔴 | ⬜ |
@@ -881,6 +885,9 @@
 
 | Item | Due | Context | Priority | Progress |
 |------|-----|---------|----------|----------|
+| **Google Ads for North Peak surplus fund lead gen** — run Google Ads targeting foreclosure surplus claimants | When possible | Plaud — 2026-11-11 Surplus Funds w/ Brent | 🟢 | ⬜ |
+| **Publish intro post about RQF ops team** — who Alfonso and Justin are and their deal execution roles | This week | Plaud — 2026-11-10 Double-Close w/ Brent | 🟡 | ⬜ |
+| **Host monthly community call on deal mechanics** (EMD basics, double-close, roles) — Alfonso + Justin | Dec 2026 | Plaud — 2026-11-10 Double-Close w/ Brent | 🟡 | ⬜ |
 | **Create short educational videos on key financial terms: recourse vs. non-recourse, deal type definitions** | This month | Nov 18 RQF funding training session | 🟡 | ⬜ |
 | **Organize LinkedIn lead-gen competition with prize for RQF team partners** | This month | Nov 18 RQF funding training session | 🟡 | ⬜ |
 | **Develop list of 30 target title companies for long-term outreach campaign** — Paul/Justin | This month | Nov 18 L10 — title company pipeline | 🟡 | ⬜ |
