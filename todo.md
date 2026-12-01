@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-11-30 — Morning transcript review — +7 new items from Nov 12, Nov 11, Nov 10, Oct 13 Plaud transcripts**
+**Last updated: 2026-12-01 — Morning transcript review — +10 new items from 2026-11-30 Plaud transcripts**
 
 ---
 
@@ -281,6 +281,13 @@
 | **Verify EHM spreadsheet payment amounts are correct** — $121,488.75 funded total; 3 pending VOs unconfirmed; ~$3,322.50 estimated still owed; Nov 6 payment cycle with $1,612.50 expected | ASAP | Nov 17 Plaud — DSCR & EHM Reconciliation call with Cortland | 🔴 | ⬜ |
 | **Send RQF lending resources + stack deal intake info to Gamma (Healing Oasis) / Nancy — 2.5 pts quoted for standard transactional deal; they fund sub-to, stack method, assumable FHA/VA** | This week | Plaud 11-24 — Gamma consult via Sean | 🟡 | ⬜ |
 | **Research credit-sponsor HELOC structure for assumable/sub-to deals** — explore putting property in trust/LLC so buyer can be credit sponsor for HELOC in 2nd position (seller carry stays out of lien position) | When deal arises | Plaud 11-24 — Nancy's equity-access question on sub-to deals | 🟢 | ⬜ |
+| **Send Gamma surplus-recovery contract for Iowa auction by 10 AM** — Iowa property owes ~$120K, worth ~$180K; authorize surplus pursuit before sheriff auction | Dec 1 🚨 | Plaud — 11-30 Real Estate Deals | 🔴 | ⬜ |
+| **Get Josh's financing numbers for Gamma's pending deals** — if not received by EOD, identify replacement lender for 2 at-risk deals | Dec 1 | Plaud — 11-30 Real Estate Deals | 🔴 | ⬜ |
+| **Find DSCR lenders underwriting Airbnb-type revenue for sober-living/recuperative-care acquisitions** — incl. North Edgewood LA ($2.7M); coordinate w/ Joss | ASAP | Plaud — 11-30 Real Estate Deals | 🔴 | ⬜ |
+| **Explore alt DSCR/transactional funding for Gamma's NJ closing** — ~$350–405K proceeds at stake; NJ deal must close by Dec 6 | Dec 6 | Plaud — 11-30 Real Estate Deals | 🔴 | ⬜ |
+| **Prepare backup funding option for Gamma's Josh-financed deal** — review if current financing fails to close | ASAP | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
+| **Secure funding for Gamma's Dec 27 deadline deal** — existing lender may not meet timeline | Dec 27 | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
+| **Review loan-against-asset structure w/ Justin Palaka** — short-term loan documented vs. another asset, wired directly to escrow for Gamma deals | ASAP | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
 ---
 
 ## 📞 Follow-Ups / Outreach
@@ -533,6 +540,7 @@
 | **Ask DSCR lenders about Cortland's West Valley deal** — $449K list, $316K existing debt, $25K rehab, ~$5K/month sober-living tenant; Morby Method structure; Cortland to run comps first | This week | Nov 17 Plaud — DSCR & Morby Deal Advisory with Cortland Brown | 🟡 | ⬜ |
 | **Follow up with Gamma (Healing Oasis) & Nancy via Sean — schedule test stack/double-close deal; targeting 2,500 closes in 2027; active in Vegas, TX, CA, FL, MT** | This week | Plaud 11-24 — Gamma & Nancy intro call via Sean | 🟡 | ⬜ |
 | **Follow up with Charlotte Hudgins — confirm she sent Christine Key the Skool community invite link for referral tracking** | This week | 11-25 SKOOL — referral tracking action item | 🟢 | ⬜ |
+| **Follow up with Sean on white-label deal submission platform** — DSCR and stack deal routing; mentioned as longer-term simplification | This week | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
 ---
 
 | **Enforce ethical disclosure protocol in Morby Method deals** — require seller signature on single-page disclosure (purchase price, total debt, cash to buyer) before funding any over-leveraged or Morby/Echo deal | Ongoing | Sep 29 Owners Club lender panel — Paul affirmed this as firm RQF policy; document in lender guidelines | 🟢 | ⬜ |
@@ -856,6 +864,7 @@
 | **Check DSCR rental seasoning requirement** — how long rental history required before DSCR refinance available; confirm with lenders | This week | Nov 17 Plaud — DSCR & Morby Deal Advisory with Cortland Brown | 🟢 | ⬜ |
 | **Verify latest referral/lead-gen agreement, revise/shorten, circulate for signature — Jeff, Megan, Jeremy, Josh, Julian** | This week | Oct 27 SKOOL — platform white-label referral agreement update | 🟡 | ⬜ |
 | **Continue developing Acrux fund framework with Adam while proceeding with existing RQF/Pinecone opportunities** | This week | Oct 27 SKOOL — Acrux = coordinated private credit + public markets + RE vehicle | 🟡 | ⬜ |
+| **Document business SOPs and clean data before building new AI agents** — store in GitHub or Notion; ensure AI has reliable, structured access before relying on it for audits or follow-ups | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 ---
 
 | **Build referral-lending as full RQF branch** — update processes, lender communications, partner engagement | Q4 2026 | 09-15 Lorena interview | 🔴 | |
@@ -964,6 +973,8 @@
 | **Scale Lila social media bot** to increase from 3-4/week post frequency; track results | This week | Plaud 2026-11-11 Community Call — Lila bot working | 🟡 | ⬜ |
 | **Monitor RQF holiday pricing (1.0%) volume through Dec 31 — decide if rate becomes permanent** | Dec 31 | 11-25 SKOOL — double close / holiday pricing session | 🟡 | ⬜ |
 | **Host Echo Funding Skool session — next Tuesday Dec 1, 6 PM MT** | Dec 1 | 11-25 SKOOL — announced next session | 🟡 | ⬜ |
+| **Build AI thought-leadership content workflow for LinkedIn** — use Claude to find articles, draft 500-word posts and LinkedIn editorial layouts; apply to Pinecone Capital brand | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
+| **Create podcast outreach one-pager for Pinecone Capital** — photo, mission, differentiators, 5–10 talking topics (preferred 20–30 min format); distribute via LinkedIn DMs | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 ---
 
 | **Support Dave (Acrux, 2% GP) with investor script for LP calls** — talking points covering: escrow safety model, double-close mechanics, timing controls, deal risk mitigation, RQF track record; Dave is ready to pitch his first LP (McRae) | **This week** | 2026-09-15 Dave GP call — Dave's LP pitch conversations starting; needs a script for his network | 🟡 | ⬜ |
