@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-12-01 — Morning transcript review — +10 new items from 2026-11-30 Plaud transcripts**
+**Last updated: 2026-12-02 — Morning transcript review — +7 new items from 12-01 Plaud transcripts**
 
 ---
 
@@ -541,6 +541,8 @@
 | **Follow up with Gamma (Healing Oasis) & Nancy via Sean — schedule test stack/double-close deal; targeting 2,500 closes in 2027; active in Vegas, TX, CA, FL, MT** | This week | Plaud 11-24 — Gamma & Nancy intro call via Sean | 🟡 | ⬜ |
 | **Follow up with Charlotte Hudgins — confirm she sent Christine Key the Skool community invite link for referral tracking** | This week | 11-25 SKOOL — referral tracking action item | 🟢 | ⬜ |
 | **Follow up with Sean on white-label deal submission platform** — DSCR and stack deal routing; mentioned as longer-term simplification | This week | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
+| **Contact Jeremy** re outstanding referral payments — confirm amounts and request payment | ASAP | From 12-01 CRM mtg | 🔴 | [ ] |
+| **Verify CRM payout tracking** when first double-close deals go live — confirm funded deals with referral payments appear correctly | Wk Dec 7 | From 12-01 CRM mtg | 🟡 | [ ] |
 ---
 
 | **Enforce ethical disclosure protocol in Morby Method deals** — require seller signature on single-page disclosure (purchase price, total debt, cash to buyer) before funding any over-leveraged or Morby/Echo deal | Ongoing | Sep 29 Owners Club lender panel — Paul affirmed this as firm RQF policy; document in lender guidelines | 🟢 | ⬜ |
@@ -865,6 +867,7 @@
 | **Verify latest referral/lead-gen agreement, revise/shorten, circulate for signature — Jeff, Megan, Jeremy, Josh, Julian** | This week | Oct 27 SKOOL — platform white-label referral agreement update | 🟡 | ⬜ |
 | **Continue developing Acrux fund framework with Adam while proceeding with existing RQF/Pinecone opportunities** | This week | Oct 27 SKOOL — Acrux = coordinated private credit + public markets + RE vehicle | 🟡 | ⬜ |
 | **Document business SOPs and clean data before building new AI agents** — store in GitHub or Notion; ensure AI has reliable, structured access before relying on it for audits or follow-ups | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
+| **Finish realquickfunds.com/pace landing page** — PDF lead capture for Pace Morby 10-day call series | Dec 2 | From 12-01 CRM mtg — lead gen for VIP conversions | 🔴 | [ ] |
 ---
 
 | **Build referral-lending as full RQF branch** — update processes, lender communications, partner engagement | Q4 2026 | 09-15 Lorena interview | 🔴 | |
@@ -975,6 +978,7 @@
 | **Host Echo Funding Skool session — next Tuesday Dec 1, 6 PM MT** | Dec 1 | 11-25 SKOOL — announced next session | 🟡 | ⬜ |
 | **Build AI thought-leadership content workflow for LinkedIn** — use Claude to find articles, draft 500-word posts and LinkedIn editorial layouts; apply to Pinecone Capital brand | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 | **Create podcast outreach one-pager for Pinecone Capital** — photo, mission, differentiators, 5–10 talking topics (preferred 20–30 min format); distribute via LinkedIn DMs | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
+| **Follow up with Pace Morby** re upcoming highlight on Gator community calls (Pace indicated on 12-01 call he'd highlight Paul in 'next couple days') | Dec 3-4 | From 12-01 Pace Morby community call | 🟡 | [ ] |
 ---
 
 | **Support Dave (Acrux, 2% GP) with investor script for LP calls** — talking points covering: escrow safety model, double-close mechanics, timing controls, deal risk mitigation, RQF track record; Dave is ready to pitch his first LP (McRae) | **This week** | 2026-09-15 Dave GP call — Dave's LP pitch conversations starting; needs a script for his network | 🟡 | ⬜ |
