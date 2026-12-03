@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-12-02 — Morning transcript review — +7 new items from 12-01 Plaud transcripts**
+**Last updated: 2026-12-03 — Morning transcript review — +1 new item from 12-02 Plaud transcript (Dr. Tatum guest presenter follow-up)**
 
 ---
 
@@ -472,6 +472,7 @@
 | **Call Carnes** — contact from Merchants Bank meeting re: lending partnership | This week | Nov 16 LENDER Merchants Bank | 🟡 | ⬜ |
 | **Develop list of 30 target title companies in attorney states (starting NJ) for outreach** | This week | Nov 18 L10 — attorney state expansion | 🟡 | ⬜ |
 | **Schedule another joint working session with Grant** — foreclosure surplus research follow-up | This week | Nov 19 PARTNER — surplus research | 🟡 | ⬜ |
+| **DM Dr. Tatum** (Collaborating Voices Foundation, @collaboratingvoicesfoundation) to schedule her as guest presenter on a Tuesday Skool community call — nonprofit real estate model | This week | Plaud — 12/02 Skool community call, Stack Method teaching session | 🟢 | ⬜ |
 ## 🧭 Personal / Standards
 
 | Item | Due | Context | Priority | Progress |
