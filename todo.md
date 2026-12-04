@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-12-03 — Morning transcript review — +1 new item from 12-02 Plaud transcript (Dr. Tatum guest presenter follow-up)**
+**Last updated: 2026-12-04 — Morning transcript review — +34 new items from 11-18 through 12-03 Plaud transcripts**
 
 ---
 
@@ -221,6 +221,13 @@
 | **Draft and send fund committee contracts** — Pinecone Capital governance docs | This week | Nov 11 L10 — fund governance | 🟡 | ⬜ |
 | **Pursue Snyder Highway title insurance claim** — omitted $340k lien, lender in 4th position; escalate with title company | ASAP | Nov 18 TEAM — title defect discovered | 🔴 | ⬜ |
 | **Send DocuSign to formalize Dave as Acrux GP + add Dave and Adam to Pinecone investment committee** | ASAP | Oct 27 SKOOL — Acrux fund structure; Dave/Adam addition to investment committee | 🔴 | ⬜ |
+| **Dylan Clark — Rescap Plus side letter: audit terms, sign via ZSign, auto-route executed copy to Dylan** | ASAP | 11-19 Plaud — Surplus+ Brent/Kiefer call | 🔴 | ⬜ |
+| **Capital request RQF→Pinecone Capital: resolve entity structure, generate and sign via ZSign (Paul signs both sides)** | ASAP | 11-19 Plaud — RQF/Pinecone Capital structure | 🔴 | ⬜ |
+| **Brown Palaca and Associates OA update — make Paul 100% owner and managing member with full signing authority; include Justin's lending authority up to $500K** | ASAP | 11-18 Plaud — Brown Palaca OA | 🔴 | ⬜ |
+| **Finalize accounting and tax treatment of company and personal fund advances (loan vs. equity) with tax adviser — by Dec 31, 2026** | Dec 31, 2026 | 12-01 Plaud — year-end accounting | 🔴 | ⬜ |
+| **Brown Pelican Associates operating agreement — complete and confirm dual signature ASAP** | ASAP | 11-19 Plaud — Surplus+ entity setup | 🟡 | ⬜ |
+| **RV park fund — draft bullet-point framework for seasonal fund deployment and investor withdrawal schedule for investment committee review** | ASAP | 12-02 Plaud — RV park fund liquidity | 🟡 | ⬜ |
+| **RV park fund — draft side letter documenting seasonal liquidity framework between fund and park entities** | ASAP | 12-02 Plaud — RV park fund side letter | 🟡 | ⬜ |
 ## 🏘️ Deals — Acquisition Review
 
 | Item | Due | Context | Priority | Progress |
@@ -288,6 +295,7 @@
 | **Prepare backup funding option for Gamma's Josh-financed deal** — review if current financing fails to close | ASAP | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
 | **Secure funding for Gamma's Dec 27 deadline deal** — existing lender may not meet timeline | Dec 27 | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
 | **Review loan-against-asset structure w/ Justin Palaka** — short-term loan documented vs. another asset, wired directly to escrow for Gamma deals | ASAP | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
+| **Pennsylvania RV Park — $1.7M capital raise needed for $5.5M seller-finance deal; advance broker/seller negotiations** | This month | 11-19 Plaud — RV Park deals | 🟡 | ⬜ |
 ---
 
 ## 📞 Follow-Ups / Outreach
@@ -473,6 +481,15 @@
 | **Develop list of 30 target title companies in attorney states (starting NJ) for outreach** | This week | Nov 18 L10 — attorney state expansion | 🟡 | ⬜ |
 | **Schedule another joint working session with Grant** — foreclosure surplus research follow-up | This week | Nov 19 PARTNER — surplus research | 🟡 | ⬜ |
 | **DM Dr. Tatum** (Collaborating Voices Foundation, @collaboratingvoicesfoundation) to schedule her as guest presenter on a Tuesday Skool community call — nonprofit real estate model | This week | Plaud — 12/02 Skool community call, Stack Method teaching session | 🟢 | ⬜ |
+| **Send WhatsApp to tech group re HubSpot renewal reminder — Jan 15, 2027 deadline** | ASAP | 11-26 Plaud — HubSpot transition | 🔴 | ⬜ |
+| **Follow up with Ronald Paulus re white-label and referral arrangement for his Skool community — tentatively Dec 5, 2026** | Dec 5, 2026 | 12-01 Plaud — Ronald Paulus Skool deal | 🔴 | ⬜ |
+| **Coordinate with Darren Heckel — intro his investor contact to Pennsylvania RV park deal (potential $250k+ contribution)** | This week | 12-02 Plaud — PA park capital raise | 🟡 | ⬜ |
+| **Sean Colby referral — clarify exact funding need (POF, stack, or secured loan); connect with appropriate lender** | This week | 12-01 Plaud — Sean Colby deal | 🟡 | ⬜ |
+| **Follow up with Dave re funding opportunity for 59-property portfolio — required docs, potential additional investors** | This week | 12-01 Plaud — Dave portfolio funding | 🟡 | ⬜ |
+| **Meet with Ted — review AI property-sourcing system, evaluate monetization (5–10% participation, deal fees, subscriptions); identify Owners Club buyers for equity positions** | ASAP | 11-25 Plaud — Ted property sourcing platform | 🟡 | ⬜ |
+| **Meet with Ted to explore probate platform collaboration — decide what to share with Rappaport's group and how to protect Ted's work** | ASAP | 11-25 Plaud — Ted probate platform | 🟡 | ⬜ |
+| **Schedule 2-hour working session with Brent Kelley and Kiefer Brown (surplus-funds title research)** | This week | 11-19 Plaud — Surplus+ working session | 🟢 | ⬜ |
+| **Submit Oakmont Circle surplus-funds title-trace workbook to education@rescueequity.com — due before Dec 16 (no class Dec 9)** | Dec 16, 2026 | 12-02 Plaud — Surplus+ training homework | 🟢 | ⬜ |
 ## 🧭 Personal / Standards
 
 | Item | Due | Context | Priority | Progress |
@@ -544,6 +561,8 @@
 | **Follow up with Sean on white-label deal submission platform** — DSCR and stack deal routing; mentioned as longer-term simplification | This week | Plaud — 11-30 Real Estate Deals | 🟡 | ⬜ |
 | **Contact Jeremy** re outstanding referral payments — confirm amounts and request payment | ASAP | From 12-01 CRM mtg | 🔴 | [ ] |
 | **Verify CRM payout tracking** when first double-close deals go live — confirm funded deals with referral payments appear correctly | Wk Dec 7 | From 12-01 CRM mtg | 🟡 | [ ] |
+| **Clarify S corporation filing deadline (first 90 days or first 20 days of year), monthly W-2 payments, and back-pay treatment with tax adviser** | ASAP | 12-01 Plaud — S corp election | 🔴 | ⬜ |
+| **Review work-related charges on personal cards — submit eligible reimbursements before Dec 31, 2026** | Dec 31, 2026 | 12-01 Plaud — personal card reimbursements | 🟡 | ⬜ |
 ---
 
 | **Enforce ethical disclosure protocol in Morby Method deals** — require seller signature on single-page disclosure (purchase price, total debt, cash to buyer) before funding any over-leveraged or Morby/Echo deal | Ongoing | Sep 29 Owners Club lender panel — Paul affirmed this as firm RQF policy; document in lender guidelines | 🟢 | ⬜ |
@@ -575,6 +594,10 @@
 
 | **Schedule follow-up call with Brent, Shanti, and Kiefer** — finalize target states for surplus funds pilot [STALE Aug 23] | Confirm if still needed | 2026-08-23 Surplus Funds Model — Tuesday morning was set as target | 🔴 | ⬜ |
 | **Text Mundo + Christian — campground site walk** — schedule for Tuesday after 9am [STALE Aug 17] | ASAP [STALE] | 2026-08-17 Campground/Harley — due diligence walk for acquisition | 🔴 | ⬜ |
+| **Decide: attend final Owners Club meeting in Arizona (week of Dec 7) — room booked, flight not booked** | URGENT — Dec 5 | 12-01 Plaud — OC AZ event decision | 🔴 | ⬜ |
+| **CRM rollout meeting with Justin and Roz — Dec 4, 2026 (today) — confirm hard money/DSCR prioritization and rollout sequence** | Dec 4, 2026 | 12-01 Plaud — CRM launch | 🔴 | ⬜ |
+| **Join meeting with Luna's attorney re Custer Crossing Operating Agreements and compliance — await meeting details** | TBD | 12-02 Plaud — Custer Crossing OAs | 🟡 | ⬜ |
+| **Schedule documented Q4/full-year company meeting + separate annual planning session — Jan 1–14, 2027** | Jan 2027 | 12-01 Plaud — annual planning | 🟡 | ⬜ |
 ---
 
 | **Update "Funding Box" community doc — add large deal pricing policy** — clarify pre-quote required for deals >$750k–$1M; add expedited premium (1–2% extra for <1 week close); close gap where staff used standard 2.5% on urgent deals | This week | 08-20 Group Deal Review — operational gap identified; Memphis $257k deal undercharged | 🟡 | ⬜ |
@@ -775,6 +798,13 @@
 | **Schedule and lead AI agent training series for SKOOL VIP community** | This week | Oct 13 SKOOL — build-an-AI-team series starting from scratch; Paul committed | 🟡 | ⬜ |
 | **Set up VIP Funding Hub GitHub/Obsidian repository with community knowledge for agent access** | When possible | Oct 13 SKOOL — VIP-exclusive repo of processes/contracts for AI agent connectivity | 🟢 | ⬜ |
 | **Update RQF title vetting process to confirm how title companies send refunds (wire vs. check)** | When possible | Nov 12 SKOOL — Admin RQF action item from EMD procedures training | 🟢 | ⬜ |
+| **Update investor portal return scale — display only 4.7% (preferred) and 10.1–13.3% (equity) tiers; remove other figures** | ASAP | 11-26 Plaud — investor portal display | 🔴 | ⬜ |
+| **Turn off all HubSpot auto-renewals — confirm fully off-boarded from HubSpot by Dec 31, 2026** | Dec 31, 2026 | 11-26 Plaud — HubSpot offboarding | 🔴 | ⬜ |
+| **Surplus+ lead process — build Google Sheet per state, weekly AI bot scan, go/no-go into CRM; check Dec 2 auction results** | This month | 11-19 Plaud — Surplus+ automation pipeline | 🟡 | ⬜ |
+| **Have Connor identify Skool communities focused on wholesaling/creative finance with 50+ members — list fees and community sizes** | This week | 12-01 Plaud — Skool community strategy | 🟡 | ⬜ |
+| **Investor portal — add fund-transfer logging (wired status, transfer date, source entity) to investor records** | This month | 11-26 Plaud — investor portal logging | 🟡 | ⬜ |
+| **Upload new Pinecone Capital investor-portal walkthrough video to YouTube; delete old version; send Paul updated link** | ASAP | 11-18 Plaud — Pinecone portal video | 🟡 | ⬜ |
+| **Move Metricool and selected work subscriptions to company card; confirm Veed was canceled** | ASAP | 12-01 Plaud — subscription cleanup | 🟢 | ⬜ |
 ## 🏗️ Projects — Build
 
 | Item | Due | Context | Priority | Progress |
@@ -869,6 +899,7 @@
 | **Continue developing Acrux fund framework with Adam while proceeding with existing RQF/Pinecone opportunities** | This week | Oct 27 SKOOL — Acrux = coordinated private credit + public markets + RE vehicle | 🟡 | ⬜ |
 | **Document business SOPs and clean data before building new AI agents** — store in GitHub or Notion; ensure AI has reliable, structured access before relying on it for audits or follow-ups | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 | **Finish realquickfunds.com/pace landing page** — PDF lead capture for Pace Morby 10-day call series | Dec 2 | From 12-01 CRM mtg — lead gen for VIP conversions | 🔴 | [ ] |
+| **Simplify RQF lead form — name/email required; phone/address optional; Google address autocomplete; checkboxes not dropdowns** | This month | 11-26 Plaud — lead form UX | 🟡 | ⬜ |
 ---
 
 | **Build referral-lending as full RQF branch** — update processes, lender communications, partner engagement | Q4 2026 | 09-15 Lorena interview | 🔴 | |
@@ -980,6 +1011,8 @@
 | **Build AI thought-leadership content workflow for LinkedIn** — use Claude to find articles, draft 500-word posts and LinkedIn editorial layouts; apply to Pinecone Capital brand | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 | **Create podcast outreach one-pager for Pinecone Capital** — photo, mission, differentiators, 5–10 talking topics (preferred 20–30 min format); distribute via LinkedIn DMs | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 | **Follow up with Pace Morby** re upcoming highlight on Gator community calls (Pace indicated on 12-01 call he'd highlight Paul in 'next couple days') | Dec 3-4 | From 12-01 Pace Morby community call | 🟡 | [ ] |
+| **Follow up with two portal visitors who expressed investment interest — consider allowing smaller test amount before minimum** | This week | 12-01 Plaud — investor portal leads | 🟡 | ⬜ |
+| **Resume VIP community calls 1–2x per month (separate from free calls) — consider EMD contracts and lending-process topics** | This month | 12-01 Plaud — VIP call cadence | 🟡 | ⬜ |
 ---
 
 | **Support Dave (Acrux, 2% GP) with investor script for LP calls** — talking points covering: escrow safety model, double-close mechanics, timing controls, deal risk mitigation, RQF track record; Dave is ready to pitch his first LP (McRae) | **This week** | 2026-09-15 Dave GP call — Dave's LP pitch conversations starting; needs a script for his network | 🟡 | ⬜ |
@@ -1049,5 +1082,6 @@
 | **Roz: Restore linked deal button (start EMD/VOF/DSCR from existing deal)** | — | Plaud — 11-12 CRM meeting | 🟡 | [ ] |
 | **Roz: Implement deal linking + connected chat across linked deals** | — | Plaud — 11-12 CRM meeting | 🟡 | [ ] |---
 | **Contact Sandeep re: Mitch Pomeroy deal** — accept quitclaim deed or close file — Olivia | 2026-11-22 | Nov 18 TEAM — Mitch Pomeroy deal resolution | 🟡 | ⬜ |
+| **Gwinnett County open records request (7 parcels) — await tax commissioner response before next surplus-funds action** | TBD | 11-19 Plaud — Surplus+ Gwinnett County | 🟡 | ⬜ |
 
 *Dashboard source: Plaud transcripts via Google Drive. Updated by AI transcript review pipeline — Morning run 2026-05-21: 3 new transcripts, 3 action items added. Afternoon run 2026-05-21: 1 new transcript, 1 action item added. Morning run 2026-05-22: 3 new transcripts (Paul+Justin operations, DSCR debrief, OC EOS weekly), 16 action items added; 1 non-substantive recording skipped. Afternoon run 2026-05-22: 2 new transcripts (bookkeeping standard directive re: 5419 Palmer + Curtis repayment voice note), 2 action items added. Morning run 2026-08-21: 2 new transcripts processed (2026-08-18 Morby Method Lecture, 2026-08-19 L10 CRM/Delinquent Loans/Pricing), 6 action items added. Morning run 2026-08-23: 2 transcripts processed (Raz Mihalyi drip campaign sync 2026-08-20; Traci Canning + Tony MN townhome underwriting 2026-08-19), 9 action items added. Morning run 2026-10-10: 2 new transcripts processed (2026-10-07 [PERSONAL] Capital Raising and Value-Investing Fund Comparison, 2026-10-08 [UNCLEAR] Partner Q&A Primary Lending Handoff Echo Deals LLC Shield); 5 action items added. File 7 Charlotte Hudgins (99KB) could not be processed this run due to file size. Morning run 2026-08-29: 5 new transcripts processed (Bruce Williams AROS/CA questions 2026-08-26; Debt Fund GP partnership 2026-08-26; GP Onboarding/TC/Lender Risk 2026-08-26; North Peak Recovery state selection 2026-08-26; Personal Noah CRV 2026-08-26), 7 action items added.* Morning run 2026-09-17: 9 new transcripts processed (Dave GP 09-15, Kiefer 09-03, Roger Collaboration 09-03, EMD Referral 09-03, August Results 09-03, 506b Compliance 09-03, Owners Club Assessment 09-14, L10 Six-Month 09-15, Lorena Interview Panel 09-15), 13 action items added. Morning run 2026-09-18: 9 new transcripts processed (1 file — Lending Partner Fallout — unreadable due to file size), 19 action items added. Morning run 2026-10-10: 2 new transcripts processed (2026-10-07 [PERSONAL] Capital Raising and Value-Investing Fund Comparison, 2026-10-08 [UNCLEAR] Partner Q&A Primary Lending Handoff Echo Deals LLC Shield); 5 action items added. Morning run 2026-09-21: 5 new transcripts processed (09-16 Providence 17-acre subdivision feasibility, 09-18 Hans Peterson real estate consult + Relay wire auth, 09-18 Multi-Faceted RE discussion, 09-18 Casual personal conversation, 09-18 Capital Raising/SEC Compliance), 10 action items added. Morning run 2026-10-09: 6 new transcripts processed (2026-09-30 [PARTNER] Networking/Dave, 2026-10-02 [PARTNER] RV Park Scouting Capitol Reef, 2026-10-05 [TEAM] Lending Channel Build-Out, 2026-10-06 [EXEC] Weekly Strategy, 2026-10-06 [LENDER] Transactional Lending Models, 2026-10-07 [PARTNER] Custer LLC); 6 non-work/skipped files; 9 action items added. Morning run 2026-10-10: 2 new transcripts processed (2026-10-07 [PERSONAL] Capital Raising and Value-Investing Fund Comparison, 2026-10-08 [UNCLEAR] Partner Q&A Primary Lending Handoff Echo Deals LLC Shield); 5 action items added. Morning run 2026-10-14: 2 new transcripts processed (2026-10-13 [CLIENT] Cozy Corner RV Park Acquisition Analysis — Noel Wade, 2026-10-08 [PARTNER] Custer Crossings OA and IC Veto — Christian Clark, Mundo Sanchez, Andre Shepherd); 1 file unreadable/entity-not-found (2026-10-08 [PARTNER] Surplus+ Accountability); 2 non-work files skipped (Plaud vendor marketing, Plaud vendor tutorial); 10 action items added.
