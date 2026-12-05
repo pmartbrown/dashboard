@@ -1,5 +1,5 @@
 # Paul Brown — Master Task Dashboard
-**Last updated: 2026-12-04 — Morning transcript review — +34 new items from 11-18 through 12-03 Plaud transcripts**
+**Last updated: 2026-12-05 — Morning transcript review — +5 new items from 2026-12-03 Plaud transcripts (Ted Sanders surplus automation, SKOOL EMD session)**
 
 ---
 
@@ -300,6 +300,7 @@
 
 ## 📞 Follow-Ups / Outreach
 
+| **Explore North Dakota data center land opportunities** — option agreements on parcels near utility junctions; evaluate flip vs. hold strategy; contact via Ted Sanders | This month | 2026-12-03 Plaud — Ted Sanders data center land strategy | 🟢 | ⬜ |
 | Item | Due | Context | Priority | Progress |
 |------|-----|---------|----------|----------|
 | **Help Isaac (Trinity HS Solutions) submit deal via Google Meet screen share** — Paul Brown | 2026-11-18 | Nov 18 L10 — Isaac onboarding | 🟡 | ⬜ |
@@ -493,6 +494,7 @@
 ## 🧭 Personal / Standards
 
 | Item | Due | Context | Priority | Progress |
+| **Reconnect with Ted Sanders** after surplus recovery workflow is documented with Brent — assess AI scraper feasibility, timeline, and cost | After workflow docs | 2026-12-03 Plaud — Ted Sanders surplus recovery automation call | 🟡 | ⬜ |
 |------|-----|---------|----------|----------|
 | **Arrange ASAP Locksmith appointment to rekey both locks (handle + deadbolt) to same key — 4540 S 600 E, Murray UT shed** | ASAP | Nov 20 personal task | 🟡 | ⬜ |
 | **Grant: Research foreclosure-notice sources and posting schedules state by state** | ASAP | Nov 20 Grant collab — Gwinnett auction prep | 🟡 | ⬜ |
@@ -565,6 +567,7 @@
 | **Review work-related charges on personal cards — submit eligible reimbursements before Dec 31, 2026** | Dec 31, 2026 | 12-01 Plaud — personal card reimbursements | 🟡 | ⬜ |
 ---
 
+| **Contact Chris Sheff (via Roger Oquist) and Ken McElroy (via Pace Morby)** re: girls wrestling charity board connections | This month | 2026-12-03 Plaud — SKOOL EMD session next steps | 🟢 | ⬜ |
 | **Enforce ethical disclosure protocol in Morby Method deals** — require seller signature on single-page disclosure (purchase price, total debt, cash to buyer) before funding any over-leveraged or Morby/Echo deal | Ongoing | Sep 29 Owners Club lender panel — Paul affirmed this as firm RQF policy; document in lender guidelines | 🟢 | ⬜ |
 | **Arrange locksmith appointment to rekey both locks on shed at 4540 S 600 E, Murray UT** — door-handle + deadbolt to same key | ASAP | Nov 18 TEAM — property maintenance | 🟢 | ⬜ |
 ## 💪 Health
@@ -900,6 +903,8 @@
 | **Document business SOPs and clean data before building new AI agents** — store in GitHub or Notion; ensure AI has reliable, structured access before relying on it for audits or follow-ups | This week | Plaud — 11-30 AI Content Workshop | 🟢 | ⬜ |
 | **Finish realquickfunds.com/pace landing page** — PDF lead capture for Pace Morby 10-day call series | Dec 2 | From 12-01 CRM mtg — lead gen for VIP conversions | 🔴 | [ ] |
 | **Simplify RQF lead form — name/email required; phone/address optional; Google address autocomplete; checkboxes not dropdowns** | This month | 11-26 Plaud — lead form UX | 🟡 | ⬜ |
+| **Document step-by-step surplus recovery workflow with Brent Kelley** — GSCCCA county deed scraping, credential setup, automation readiness assessment for Ted Sanders integration | This week | 2026-12-03 Plaud — Ted Sanders surplus recovery automation call | 🔴 | ⬜ |
+| **Purchase GSCCCA premium subscription ($30/mo)** — county deed data access for Ted Sanders surplus recovery scraper; pass credentials to Ted after workflow documented | This week | 2026-12-03 Plaud — Ted Sanders surplus recovery automation call | 🟡 | ⬜ |
 ---
 
 | **Build referral-lending as full RQF branch** — update processes, lender communications, partner engagement | Q4 2026 | 09-15 Lorena interview | 🔴 | |
